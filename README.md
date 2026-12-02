@@ -62,7 +62,7 @@ flowchart LR
 # **`Awesome`** [Linux](https://wikipedia.org/wiki/Linux) Reverse [Engineering](https://www.reddit.com/r/ReverseEngineering/) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
 
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://en.wikipedia.org/wiki/History_of_Linux)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://wikipedia.org/wiki/History_of_Linux)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/playlist?list=PL9V4Zu3RroiVlMaBS8X6_nkXz6FPyGa-O&si=cpcPuFPVFc7-Zy1L) 
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/LinuxMalware/)
 
@@ -111,17 +111,21 @@ flowchart TB
 
 ## Tools
 
-### [ELF File](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) Viewer/Editor
+### [ELF File](https://wikipedia.org/wiki/Executable_and_Linkable_Format) Viewer/Editor
 - [Online ELF Viewer](https://www.sunshine2k.de/coding/javascript/onlineelfviewer/onlineelfviewer.html) - [Online ELF viewer](https://www.sunshine2k.de/coding_typescript.html#onlineELFviewer) to show the contents ELF files.
 - [XELFViewer](https://github.com/horsicq/XELFViewer) - [XELFViewer](https://horsicq.github.io/) is ELF file viewer/editor for Windows, Linux and MacOS.
 
-### [Disassembler](https://en.wikipedia.org/wiki/Disassembler)
+### Reverse Engineering Frameworks
+- [radare2](https://radare2.com/) - UNIX-like reverse engineering framework and command-line toolset.
+- [Ghidra](https://github.com/nationalsecurityagency/ghidra) - Ghidra is a software reverse engineering (SRE) framework.
+- [angr](https://github.com/angr/angr) - A powerful and user-friendly binary analysis platform!
+ 
+
+### [Disassembler](https://wikipedia.org/wiki/Disassembler)
 
 - [GNU-objdump](https://man7.org/linux/man-pages/man1/objdump.1.html)
 
 - [LLVM-objdump](https://llvm.org/docs/CommandGuide/llvm-objdump.html)
-
-- [radare2](https://radare2.com/)
 
 - [ndisasm](https://linux.die.net/man/1/ndisasm)
 
@@ -131,13 +135,17 @@ flowchart TB
 
 - [Hopper](https://www.hopperapp.com/)
 
-- [Ghidra](https://github.com/nationalsecurityagency/ghidra)
+- [pwndbg](https://github.com/pwndbg/pwndbg)
 
 - [REDasm](https://redasm.dev/)
 
-### [Decompiler](https://en.wikipedia.org/wiki/Decompiler)
+### [Decompiler](https://wikipedia.org/wiki/Decompiler)
 
-### [Debugging](https://en.wikipedia.org/wiki/Debugger) Tools
+### [Debugging](https://wikipedia.org/wiki/Debugger) Tools
+- [rr](https://github.com/rr-debugger/rr) - rr is a lightweight tool for recording, replaying and debugging execution of applications (trees of processes and threads).
+
+### CPU [Emulator](https://wikipedia.org/wiki/Emulator) Framework
+- [unicorn](https://github.com/unicorn-engine/unicorn) - Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)
 
 ##
 
